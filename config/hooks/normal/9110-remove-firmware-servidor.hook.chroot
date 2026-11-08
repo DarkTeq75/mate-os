@@ -1,5 +1,5 @@
 #!/bin/sh
 set -e
-apt-get purge -y firmware-libertas firmware-marvell-prestera || true
+apt-get purge -y firmware-libertas firmware-marvell-prestera firmware-netronome || true
 apt-get autoremove -y || true
 exit 0
