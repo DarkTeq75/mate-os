@@ -1,7 +1,7 @@
-PRETTY_NAME="Mate!_OS"
+PRETTY_NAME="Mate!_OS 1.1"
 NAME="Mate!_OS"
-VERSION_ID="1.0"
-VERSION="1.0 (Trixie)"
+VERSION_ID="1.1"
+VERSION="1.1 (Trixie)"
 VERSION_CODENAME=trixie
 ID=mate-os
 ID_LIKE=debian

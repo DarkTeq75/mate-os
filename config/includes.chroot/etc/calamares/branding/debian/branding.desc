@@ -8,10 +8,10 @@ windowPlacement: center
 strings:
     productName:         Mate!_OS
     shortProductName:    Mate!_OS
-    version:             1.0
-    shortVersion:        1.0
-    versionedName:       Mate!_OS 1.0
-    shortVersionedName:  Mate!_OS 1.0
+    version:             1.1
+    shortVersion:        1.1
+    versionedName:       Mate!_OS 1.1
+    shortVersionedName:  Mate!_OS 1.1
     bootloaderEntryName: MateOS
     productUrl:          https://github.com/DarkTeq75/mate-os
     supportUrl:          https://github.com/DarkTeq75/mate-os
