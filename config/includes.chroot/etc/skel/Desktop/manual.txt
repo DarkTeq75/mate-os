@@ -20,11 +20,19 @@ ou instale o sistema no computador (veja a seção 6).
 2. COMO ENCONTRAR AS COISAS
 ------------------------------------------------------------------
 
-Na barra preta, no topo da tela:
+Na barra preta, no topo da tela, o botão MENU (canto superior
+esquerdo) abre tudo:
 
-  Aplicações   Todos os programas instalados, separados por grupo.
-  Locais       Suas pastas: Pasta pessoal, Documentos, Downloads...
-  Sistema      Configurações do computador e a opção Desligar.
+  Busca        Digite o nome de um programa no campo "Digite para
+               procurar..." e ele aparece na hora.
+  Categorias   Na lista da esquerda: Acessórios, Desenvolvimento,
+               Escritório, Gráficos, Internet, Jogos, Som e Vídeo
+               e outras. Clique em "Tudo" para ver todos.
+  Desligar     Ícones no canto inferior esquerdo do Menu
+               (veja a seção 3).
+
+Para abrir suas pastas (Documentos, Downloads...), abra o Caja,
+o gerenciador de arquivos: clique em Menu e digite Caja na busca.
 
 Na área de trabalho:
 
@@ -36,8 +44,10 @@ Na área de trabalho:
 3. COMO DESLIGAR
 ------------------------------------------------------------------
 
-Clique em Sistema e depois em Desligar. Escolha no menu a opção
-que você quer.
+Clique em Menu. Na parte de baixo da lista da esquerda ficam três
+ícones: sair da sessão, bloquear a tela e desligar. O último, com o
+símbolo de energia, é o de desligar. Clique nele e, se aparecer uma
+janela de opções, escolha a que você quer.
 
 
 ------------------------------------------------------------------
@@ -61,7 +71,8 @@ instala quando precisar:
   2. Clique no atalho do programa que você quer.
   3. Uma janela preta abre e instala sozinha. Quando terminar,
      aperte Enter para fechar.
-  4. O programa passa a aparecer no menu Aplicações.
+  4. O programa passa a aparecer no Menu. Se não achar, digite o
+     nome dele no campo de busca.
 
 O nome de cada atalho mostra o programa e, entre parênteses, o que
 ele substitui. Exemplo: "LibreOffice (Microsoft Office)".
@@ -93,9 +104,9 @@ arquivos antes.
   No Windows                      No Mate!_OS
   ------------------------------  ---------------------------------
   Microsoft Edge / Chrome         Firefox ESR
-  Bloco de Notas                  Pluma (menu Aplicações)
-  Gerenciador de Tarefas          Gerenciador de tarefas
-  Explorador de Arquivos          Menu Locais
+  Bloco de Notas                  Pluma (Menu)
+  Gerenciador de Tarefas          Gerenciador de tarefas (Menu)
+  Explorador de Arquivos          Caja (Menu)
   Loja da Microsoft               Loja do Debian (Apps > Lojas)
   Microsoft Office                LibreOffice (Apps)
   Foxit Reader                    Okular (Apps)
@@ -108,8 +119,8 @@ arquivos antes.
   Oracle                          PostgreSQL (Apps)
   Astah Community                 Umbrello (Apps)
 
-Os programas marcados com (Apps) são instalados pelos atalhos da
-pasta Apps.
+Os marcados com (Apps) são instalados pelos atalhos da pasta Apps.
+Os marcados com (Menu) você acha digitando o nome na busca do Menu.
 
 O Gerenciador de tarefas abre em uma janela preta e mostra o que
 está rodando e quanto de memória cada programa usa. Para sair,
