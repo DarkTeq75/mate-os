@@ -36,7 +36,7 @@ toplevel-id='top'
 applet-iid='WnckletFactory::WindowListApplet'
 locked=true
 object-type='applet'
-position=280
+position=55
 toplevel-id='top'
 
 [org/mate/panel/toplevels/top]
