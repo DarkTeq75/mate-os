@@ -2,11 +2,11 @@
 picture-filename='/usr/share/backgrounds/mateos/cuiaetuxdark.jpg'
 
 [org/mate/desktop/interface]
-gtk-theme='Adwaita-dark'
+gtk-theme='BlackMATE'
 icon-theme='mate'
 
 [org/mate/Marco/general]
-theme='Arc-Dark'
+theme='BlackMATE'
 
 [org/mate/panel/general]
 object-id-list=['brisk-menu', 'notification-area', 'clock', 'object-0', 'brightness-control', 'shutdown-button']
