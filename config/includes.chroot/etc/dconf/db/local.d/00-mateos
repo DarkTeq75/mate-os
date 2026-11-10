@@ -62,10 +62,6 @@ color-scheme='prefer-dark'
 [org/mate/caja/desktop]
 home-icon-visible=false
 
-[org/mate/panel/toplevels/top/background]
-type='color'
-color='#000000'
-
 [org/mate/panel/objects/shutdown-button]
 object-type='action-applet'
 action-type='shutdown'
