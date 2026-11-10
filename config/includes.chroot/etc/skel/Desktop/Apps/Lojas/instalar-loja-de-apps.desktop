@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Instalar loja de aplicativos
+Comment=Instala a loja de aplicativos e ativa o Flathub
+Exec=mate-terminal -x instalar-loja-de-apps
+Icon=system-software-install
+Terminal=false

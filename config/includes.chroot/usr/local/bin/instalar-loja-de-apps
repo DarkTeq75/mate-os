@@ -1,0 +1,23 @@
+#!/bin/bash
+echo "Instalando a loja de aplicativos..."
+echo
+
+if sudo apt update && sudo apt install -y gnome-software gnome-software-plugin-flatpak flatpak; then
+    echo
+    echo "Ativando o Flathub (mais programas)..."
+    if sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo; then
+        echo
+        echo "Pronto! A loja foi instalada."
+        echo "Para abrir, procure por Programas no Menu."
+    else
+        echo
+        echo "A loja foi instalada, mas não foi possível ativar o Flathub."
+        echo "Verifique a internet e rode este atalho de novo."
+    fi
+else
+    echo
+    echo "Deu erro na instalação. Verifique a internet e tente de novo."
+fi
+
+echo
+read -p "Pressione Enter para fechar "
