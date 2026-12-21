@@ -33,3 +33,7 @@ libreoffice
 libreoffice-l10n-pt-br
 libreoffice-help-pt-br
 hunspell-pt-br
+pipewire-pulse
+wireplumber
+pavucontrol
+systemd-timesyncd

@@ -32,6 +32,14 @@ position=10
 relative-to-edge='end'
 toplevel-id='top'
 
+[org/mate/panel/objects/volume-control]
+applet-iid='VolumeControlAppletFactory::VolumeControlApplet'
+locked=true
+object-type='applet'
+position=5
+relative-to-edge='end'
+toplevel-id='top'
+
 [org/mate/panel/objects/object-0]
 applet-iid='WnckletFactory::WindowListApplet'
 locked=true
@@ -75,3 +83,7 @@ locked=true
 object-type='applet'
 position=0
 toplevel-id='top'
+
+[org/mate/background]
+picture-filename='/usr/share/backgrounds/mateos/cuiasimplesdark.jpg'
+picture-options='zoom'
